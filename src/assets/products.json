@@ -1,0 +1,23 @@
+[
+  { "id": 1, "name": "Ноутбук", "brand": "Dell", "price": 70000 },
+  { "id": 2, "name": "Смартфон", "brand": "Samsung", "price": 60000 },
+  { "id": 3, "name": "Наушники", "brand": "Sony", "price": 12000 },
+  { "id": 4, "name": "Телевизор", "brand": "Samsung", "price": 90000 },
+  { "id": 5, "name": "Ноутбук", "brand": "Acer", "price": 30000 },
+  { "id": 6, "name": "Монитор", "brand": "LG", "price": 40000 },
+  { "id": 7, "name": "Кондиционер", "brand": "LG", "price": 40000 },
+  { "id": 8, "name": "Духовая печь", "brand": "Electrolux", "price": 50000 },
+  { "id": 9, "name": "Монитор", "brand": "Dell", "price": 30000 },
+  { "id": 10, "name": "Монитор", "brand": "Samsung", "price": 30000 },
+  { "id": 11, "name": "Индукционная плита", "brand": "Electrolux", "price": 40000 },
+  { "id": 12, "name": "Кондиционер", "brand": "Sharp", "price": 60000 },
+  { "id": 13, "name": "Монитор", "brand": "Sharp", "price": 30000 },
+  { "id": 14, "name": "Духовая печь", "brand": "LG", "price": 60000 },
+  { "id": 15, "name": "Микроволновая печь", "brand": "LG", "price": 20000 },
+  { "id": 16, "name": "Микроволновая печь", "brand": "Samsung", "price": 10000 },
+  { "id": 17, "name": "Кондиционер", "brand": "Toshiba", "price": 70000 },
+  { "id": 18, "name": "Телевизор", "brand": "Sharp", "price": 50000 },
+  { "id": 19, "name": "Духовая печь", "brand": "AEG", "price": 90000 },
+  { "id": 20, "name": "Холодильник", "brand": "AEG", "price": 100000 },
+  { "id": 20, "name": "Холодильник", "brand": "LG", "price": 80000 }
+]
